@@ -37,6 +37,7 @@ A single-player, installable campus escape game for iPhone Safari on iOS 26.3.1.
 
 ## Dorm Room design
 
+- Use character names only in dialogue. Use role descriptions in public-facing copy, including the README and screenshot alt text.
 - Keep the game page stationary during play. Long dialogs scroll inside their own panels so players can reach every control on small screens.
 - The app has one Home Screen identity and starts the Dorm Room at the site root. The old Dorm Room preview URL redirects to the root. Online launches at the root check the network for the current page and fall back to the cached build offline.
 - Start on the room art with the protagonist's portrait dialogue and a wardrobe cue. After the first outfit confirmation, stay on the room view and place the comic sound effect near the off-screen hallway door. Let the protagonist wonder about the noise, then teach the player to tap the dialogue bubble to reveal that he is locked in. The protagonist looks for his phone, calls for help, and considers the window before remembering the neighbor and their radiator signal. Use the confirmed top layer in the dialogue portrait. The room dialogue and wardrobe controls are in French.

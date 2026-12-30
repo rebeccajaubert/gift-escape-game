@@ -2,6 +2,8 @@
 
 Updated December 30, 2026.
 
+- **Readme wording.** The opening description refers to the player, and the gallery alt text describes the bedroom without naming its occupant. The project brief records the dialogue-only convention for character names.
+
 - **Readme screenshots.** Added four iPhone-sized captures of the bedroom, hall, recording studio, and inventory from the game at version 45e49632. The gallery and play link are near the top of the GitHub README.
 
 - **Game page scroll lock.** The scene stays stationary during play. The inventory and long challenge dialogs keep their own scrolling. Added browser coverage for the page scroll lock and closing the final collection. PR checks and release approval are pending.
