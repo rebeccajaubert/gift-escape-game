@@ -1,6 +1,8 @@
 # Project status
 
-Updated December 11, 2026.
+Updated December 30, 2026.
+
+- **Readme screenshots.** Added three iPhone-sized captures of the bedroom, wardrobe, and spot-the-difference puzzle from the game at version 45e49632. The gallery and play link are near the top of the GitHub README.
 
 - **Game page scroll lock.** The scene stays stationary during play. The inventory and long challenge dialogs keep their own scrolling. Added browser coverage for the page scroll lock and closing the final collection. PR checks and release approval are pending.
 
