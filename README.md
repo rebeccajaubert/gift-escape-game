@@ -4,9 +4,9 @@ An illustrated, French-language escape game designed for iPhone. Ariel is locked
 
 [Play My Escape Game](https://rebeccajaubert.github.io/gift-escape-game/)
 
-| Explore the bedroom | Choose an outfit | Spot the differences |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/bedroom.webp" width="220" alt="Ariel’s illustrated bedroom with a dialogue bubble and tappable objects"> | <img src="docs/screenshots/wardrobe.webp" width="220" alt="Wardrobe interface with a character preview and clothing choices"> | <img src="docs/screenshots/spot-the-difference.webp" width="220" alt="Two scenes to compare in the seven differences puzzle"> |
+| Bedroom | Residence hall | Recording studio | Inventory |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/bedroom.webp" width="200" alt="Ariel’s illustrated bedroom with a dialogue bubble and tappable objects"> | <img src="docs/screenshots/hallway.webp" width="200" alt="Three characters in the illustrated residence hall"> | <img src="docs/screenshots/recording-studio.webp" width="200" alt="A character stands beside the microphones in the recording studio"> | <img src="docs/screenshots/inventory.webp" width="200" alt="Inventory open with a football, flashlight, lockbox, and lighter"> |
 
 The game is a web app hosted on GitHub Pages. It can be installed on the iPhone Home Screen and saves progress locally.
 
